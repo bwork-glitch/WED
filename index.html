@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aarav & Meera | Wedding Invitation</title>
+  <meta name="theme-color" content="#f7efe5">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>AM</text></svg>">
+  <style>
+    :root { --ink:#493b63; --gold:#9b83b8; --ivory:#f4effa; --blush:#d9c7e8; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--ivory); font-family:Georgia,"Times New Roman",serif; }
+    .hero { min-height:100vh; display:grid; place-items:center; padding:32px; background:
+      radial-gradient(circle at 12% 18%, rgba(155,131,184,.16) 0 2px, transparent 3px),
+      linear-gradient(135deg,#fbf8fe,#dcd0eb); text-align:center; position:relative; overflow:hidden; }
+    .hero::before,.hero::after { content:""; position:absolute; width:320px; height:320px; border:1px solid rgba(155,131,184,.32); border-radius:50%; }
+    .hero::before { top:-230px; left:-160px; box-shadow:0 0 0 18px rgba(155,131,184,.06),0 0 0 36px rgba(155,131,184,.05); }
+    .hero::after { bottom:-230px; right:-160px; box-shadow:0 0 0 18px rgba(155,131,184,.06),0 0 0 36px rgba(155,131,184,.05); }
+    .invite { width:min(780px,92vw); min-height:min(720px,86vh); padding:64px 36px; border:1px solid rgba(155,131,184,.58); position:relative; display:flex; flex-direction:column; justify-content:center; background:rgba(253,251,255,.78); backdrop-filter:blur(4px); }
+    .invite::before { content:""; position:absolute; inset:12px; border:1px solid rgba(155,131,184,.30); pointer-events:none; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.36em; font-size:.78rem; color:var(--gold); }
+    h1 { margin:28px 0 18px; font-size:clamp(3.2rem,10vw,7.2rem); line-height:.88; font-weight:normal; letter-spacing:-.04em; }
+    h1 em { display:block; font-size:.34em; line-height:2; color:var(--gold); }
+    .date { display:flex; justify-content:center; align-items:center; gap:20px; margin:20px 0 28px; text-transform:uppercase; letter-spacing:.2em; }
+    .date span { width:72px; height:1px; background:var(--gold); }
+    .details { font-size:clamp(.92rem,2vw,1.12rem); line-height:1.9; letter-spacing:.08em; }
+    .details strong { display:block; font-size:.76rem; text-transform:uppercase; letter-spacing:.26em; color:var(--gold); }
+    .actions { margin-top:34px; display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+    .actions a,.actions button { border:1px solid var(--ink); background:var(--ink); color:white; padding:13px 18px; text-decoration:none; text-transform:uppercase; letter-spacing:.16em; font:inherit; font-size:.68rem; cursor:pointer; }
+    .actions a.secondary { background:transparent; color:var(--ink); }
+    .countdown { min-height:170px; display:flex; justify-content:center; align-items:center; gap:24px; background:var(--ink); color:white; }
+    .countdown div { min-width:72px; text-align:center; }
+    .countdown b { display:block; font-size:2.2rem; font-weight:normal; }
+    .countdown small { color:#d9c8a7; text-transform:uppercase; letter-spacing:.18em; }
+    .celebrations { padding:78px 24px 88px; background:#fbf8fe; text-align:center; }
+    .celebrations .heading { margin:0 0 12px; font-size:clamp(2.2rem,6vw,4.2rem); font-weight:normal; }
+    .celebrations .subtitle { margin:0 0 38px; color:var(--gold); letter-spacing:.18em; font-size:.78rem; text-transform:uppercase; }
+    .ceremony-list { width:min(980px,94vw); margin:auto; display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .ceremony { min-height:210px; padding:34px 22px; border:1px solid rgba(155,131,184,.45); background:rgba(255,255,255,.62); display:flex; flex-direction:column; justify-content:center; }
+    .ceremony .number { color:var(--gold); font-size:.72rem; letter-spacing:.28em; }
+    .ceremony h3 { margin:14px 0 10px; font-size:1.45rem; font-weight:normal; }
+    .ceremony p { margin:0; line-height:1.8; color:#665777; }
+    .ceremony .place { margin-top:12px; color:var(--gold); font-size:.78rem; letter-spacing:.12em; }
+    @media (max-width:600px) { .hero { padding:16px; } .invite { min-height:700px; padding:54px 20px; } .countdown { gap:8px; } .countdown div { min-width:64px; } }
+    @media (max-width:720px) { .ceremony-list { grid-template-columns:1fr; } .celebrations { padding:60px 18px; } }
+    @media print { .hero { min-height:unset; height:210mm; padding:12mm; background:white; } .invite { width:186mm; height:186mm; } .actions,.countdown { display:none; } }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <article class="invite">
+      <div class="eyebrow">Together with our families</div>
+      <h1>Aarav <em>&</em> Meera</h1>
+      <div class="date"><span></span><b>16 · 01 · 2027</b><span></span></div>
+      <div class="details">
+        <strong>Wedding Ceremony</strong>
+        Gadhada · Gujarat
+      </div>
+      <div class="actions">
+        <a href="#countdown" class="secondary">View Countdown</a>
+        <button onclick="window.print()">Print Invitation</button>
+      </div>
+    </article>
+  </main>
+  <section class="celebrations" id="celebrations">
+    <p class="subtitle">આપણા આનંદમય ક્ષણો</p>
+    <h2 class="heading">લગ્નના શુભ પ્રસંગો</h2>
+    <div class="ceremony-list">
+      <article class="ceremony">
+        <span class="number">૧</span>
+        <h3>મંડપ મુહૂર્ત</h3>
+        <p>પરંપરા અને શુભ આશિર્વાદો સાથે<br>આરંભ થતાં પવિત્ર મુહૂર્તમાં</p>
+        <div class="place">ગઢડા · ગુજરાત</div>
+      </article>
+      <article class="ceremony">
+        <span class="number">૨</span>
+        <h3>હલ્દી સમારોહ</h3>
+        <p>પીળી હલ્દીની રણક, হাস્ય અને<br>પ્રેમભરી ખુશીઓ વચ્ચે</p>
+        <div class="place">ગઢડા · ગુજરાત</div>
+      </article>
+      <article class="ceremony">
+        <span class="number">૩</span>
+        <h3>સંગીત સમારોહ</h3>
+        <p>સુરો, સંગીત અને નાચની ધમાલમાં<br>આનંદભેરું સેલિબ્રેશન</p>
+        <div class="place">ગઢડા · ગુજરાત</div>
+      </article>
+    </div>
+  </section>
+  <section class="countdown" id="countdown" aria-label="Countdown to the wedding">
+    <div><b id="days">--</b><small>Days</small></div>
+    <div><b id="hours">--</b><small>Hours</small></div>
+    <div><b id="minutes">--</b><small>Mins</small></div>
+  </section>
+  <script>
+    const target = new Date("2027-01-16T10:00:00+05:30");
+    function tick() {
+      const distance = Math.max(0, target - new Date());
+      document.getElementById("days").textContent = Math.floor(distance/86400000);
+      document.getElementById("hours").textContent = Math.floor(distance/3600000)%24;
+      document.getElementById("minutes").textContent = Math.floor(distance/60000)%60;
+    }
+    tick(); setInterval(tick,60000);
+  </script>
+</body>
+</html>
